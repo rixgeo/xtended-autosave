@@ -1,6 +1,6 @@
 rixgeo Free Share-Alike License (RFSAL), Version 1.0
 
-Copyright (c) 2026 rixgeo. All rights reserved, except as granted below.
+Copyright (c) 2027 rixgeo. All rights reserved, except as granted below.
 
 This is a custom license, written by rixgeo specifically for the software accompanying this file (the "Software"). It is not a standard license such as the GNU GPL, MIT, or Apache licenses, and it is not an OSI-approved license. It applies to the Software and to every Modified Version of it.
 
@@ -16,16 +16,17 @@ This is a custom license, written by rixgeo specifically for the software accomp
 1.2 "Software" means the source code, object code, documentation, and other materials distributed under this License by the Original Creator.
 1.3 "Modified Version" means any work based on the Software, including any fork, derivative, port, patch, reupload, or adaptation, however small the change.
 1.4 "Source Code" means the preferred form for making modifications to the work, including build scripts and instructions needed to compile and run it.
-1.5 "Distribute" means to make a copy or Modified Version available to any other person, in any form, including by reuploading it, hosting it for download, publishing it in a repository or package registry, or providing it as a network service. "Distributor" means any person or entity that Distributes the Software or a Modified Version.
+1.5 "Distribute" means to make a copy or Modified Version available to any other person, in any form, including by reuploading it, hosting it for download, publishing it in a repository or package registry, or making it available to others as a network service. "Distributor" means any person or entity that Distributes the Software or a Modified Version.
 1.6 "Paywall" means any mechanism that requires payment, a subscription, a license key, an account purchase, or any other consideration in order to access, download, install, run, or receive the Software or a Modified Version.
 1.7 "Contribution" means any code, documentation, or other material intentionally submitted to the Original Creator for inclusion in the Software. "Contributor" means any person who submits a Contribution.
-1.8 "You" means any individual or entity exercising rights under this License.
+1.8 "Private Use" means use, running, copying, or modification of the Software or a Modified Version by You, and by individuals acting solely on Your behalf as employees or contractors within the same organization or household, where no person outside that group receives access to the Software or Modified Version, in any form.
+1.9 "You" means any individual or entity exercising rights under this License.
 
 2. GRANT OF RIGHTS
 
 2.1 Subject to the conditions in this License, the Original Creator grants You a worldwide, royalty-free, non-exclusive, perpetual license to use, copy, modify, reupload, fork, and Distribute the Software and Modified Versions.
-2.2 You do not need to ask the Original Creator for permission to do any of the things listed in Section 2.1. Permission is granted in advance, and it is conditional only on compliance with Sections 3 through 7 of this License. No registration, notice, or payment is required to obtain these rights.
-2.3 Using, running, or modifying the Software for private purposes without Distributing it does not trigger the obligations in Sections 4 and 5. Private modifications need not be released, but once they are Distributed, every condition of this License applies to them.
+2.2 You do not need to ask the Original Creator for permission to do any of the things listed in Section 2.1. Permission is granted in advance. It is conditional on compliance with Sections 3 through 8 of this License. Sections 9 and 10 apply to all use of the Software and Modified Versions whether or not You comply with the other Sections. No registration, notice, or payment is required to obtain these rights.
+2.3 Private Use, as defined in Section 1.8, does not trigger the obligations in Sections 4 and 5, and it does not require You to release any modifications. Making the Software or a Modified Version available to anyone outside Private Use, whether over a network, publicly, or to any third party, is Distribution under Section 1.5 and triggers Sections 4 through 8. Once a Modified Version is Distributed, every condition of this License applies to it.
 2.4 Patent License. The Original Creator grants You a royalty-free patent license under any patent claims it owns that are necessarily infringed by the Software as released, to make, use, and Distribute the Software under this License. If You initiate litigation alleging that the Software or a Modified Version infringes a patent, all patent licenses granted to You under this License terminate.
 2.5 Third-Party Components. The Software may include components owned by others and licensed under their own terms. Those components remain under their own licenses. This License applies only to the Original Creator's work and to Modified Versions of it, and it does not change the terms of any third-party component.
 
@@ -38,18 +39,18 @@ This is a custom license, written by rixgeo specifically for the software accomp
 4. RELEASE OF SOURCE CODE
 
 4.1 If You Distribute the Software or a Modified Version in object code, binary, or any other non-source form, You must also make the complete Source Code of that version available to every recipient, at no charge, under this License.
-4.2 If You make a Modified Version available to users over a network, including as a hosted or online service, You must offer those users the complete Source Code of that Modified Version, at no charge, under this License.
+4.2 If You Distribute a Modified Version as a hosted or online service, including by making it accessible over a network to people outside Private Use, You must offer those users the complete Source Code of that Modified Version, at no charge, under this License.
 4.3 The Source Code must be provided at the same place as the object code, or through a clearly documented and freely accessible location, such as a public repository.
 4.4 Easy access. The Source Code must be easy to find and access. It may be provided as a clearly labeled link, a separate download, a folder inside the archive, or a similar method that a recipient can reach without payment, an account, a subscription, or any other condition. Source Code that is hidden, buried, incomplete, or only partly provided does not satisfy this Section.
 
 5. SAME LICENSE
 
-5.1 Every Modified Version must be licensed under this License, without alteration, and no other license may be applied to it.
+5.1 Every Modified Version that is Distributed must be licensed under this License, without alteration, and no other license may be applied to it.
 5.2 You may not add terms that restrict the rights granted here, and You may not sublicense the Software under any other license.
 5.3 Each recipient of the Software or a Modified Version automatically receives the rights granted by this License from the Original Creator and from each prior Distributor. You may not impose further restrictions on the exercise of those rights.
-5.4 Distribution through a third-party platform, such as an app store, package registry, or hosting service, is permitted only if the platform's terms do not conflict with this License. If a platform's terms conflict with this License, You may not Distribute the Software or a Modified Version through that platform.
+5.4 Distribution through a third-party platform, such as an app store, package registry, or hosting service, is permitted only if the platform's terms can be set to, or are consistent with, this License. You may not Distribute the Software or a Modified Version through any platform whose terms conflict with this License.
 5.5 Contributions. Unless You state otherwise, any Contribution You submit to the Original Creator is licensed under this License, and the Original Creator may include it in the Software and in future versions.
-5.6 Websites and hosting services. If You upload a fork or Modified Version to any website, hosting service, marketplace, or other platform, You must set the license or rules of agreement on that platform to this License, or to the matching identifier if the platform offers one. If the platform's license or rules of agreement do not correspond to this License, those platform terms are void, and this License governs the upload in full. Platform terms may not add restrictions beyond this License.
+5.6 Websites and hosting services. If You upload a fork or Modified Version to any website, hosting service, marketplace, or other platform, You must set the license or rules of agreement on that platform to this License, or to the matching identifier if the platform offers one. You may not upload a fork or Modified Version to a platform that will not accept this License or a matching identifier. Where a platform's terms do not correspond to this License, the upload is in breach of this License. Nothing in a platform's terms may limit or add to the rights that this License grants to recipients, and as between the Original Creator, You, and recipients, this License governs the Software and every Modified Version regardless of any platform's terms.
 
 6. ATTRIBUTION
 
@@ -82,10 +83,10 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE ORIGINA
 
 11. TERMINATION
 
-11.1 If You breach this License, Your rights under it terminate automatically.
-11.2 If You cure a breach within 30 days after first becoming aware of it, and this is Your first breach, Your rights are reinstated.
+11.1 If You breach a condition in Sections 2.2 through 8 of this License, Your rights under this License terminate automatically. Sections 9 and 10 are not affected by termination.
+11.2 If You cure a breach within 30 days after first becoming aware of it, and this is Your first breach, Your rights are reinstated. Reinstatement does not excuse any breach that occurred before the cure.
 11.3 Termination of Your rights does not terminate the rights of anyone who has received copies or Modified Versions from You under this License, provided those recipients remain in compliance.
-11.4 Sections 6, 9, 10, and 12 survive any termination of this License.
+11.4 Survival. Termination does not excuse any breach that occurred before termination. Sections 3, 4, 5, 6, 7, and 8 continue to apply to every copy and Modified Version You Distributed while Your rights were in effect. Sections 6, 9, 10, and 12 survive any termination of this License.
 
 12. GENERAL
 
@@ -95,8 +96,8 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE ORIGINA
 12.4 Trademarks. This License does not grant any trademark rights in the name "rixgeo" or any logo associated with the Original Creator.
 12.5 Assignment. The Original Creator may transfer its rights under this License. You may not transfer Your rights under this License, except as they pass automatically to recipients under Section 5.3.
 12.6 Versions. The Original Creator may publish later versions of this License. The Software, and any version of it, is licensed under the version of this License that accompanied it, unless the Original Creator states otherwise.
-12.7 Contact for permissions and questions about this License:
-- GitHub: https://github.com/rixgeo
+12.7 Contact for permissions and questions about this License. The primary contact is GitHub. If any other listed contact stops working, use GitHub.
+- GitHub (primary): https://github.com/rixgeo
 - Discord: rixgeo.exe (user ID 1278719917830570036); community server: https://discord.gg/Bsbx5FU4xp
 - Liberty City: https://libertycity.net/user/rixgeo/
 
